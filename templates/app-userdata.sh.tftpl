@@ -1,0 +1,22 @@
+#!/bin/bash
+# Installs nginx and serves a page that identifies this instance (IMDSv2).
+set -uxo pipefail
+
+for attempt in $(seq 1 30); do
+  dnf install -y nginx && break
+  sleep 10
+done
+
+TOKEN=$(curl -s -X PUT "http://169.254.169.254/latest/api/token" -H "X-aws-ec2-metadata-token-ttl-seconds: 300")
+INSTANCE_ID=$(curl -s -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/instance-id)
+AZ=$(curl -s -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/placement/availability-zone)
+
+cat > /usr/share/nginx/html/index.html <<EOF
+<!doctype html>
+<html><body>
+<h1>${name} app tier</h1>
+<p>Served by $INSTANCE_ID in $AZ</p>
+</body></html>
+EOF
+
+systemctl enable --now nginx

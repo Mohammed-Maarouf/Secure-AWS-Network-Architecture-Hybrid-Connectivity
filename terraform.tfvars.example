@@ -1,0 +1,34 @@
+# Copy to terraform.tfvars and adjust.
+
+region      = "us-east-1"
+project     = "secnet"
+environment = "lab"
+
+# Restrict the ALB to your own address for the lab, e.g. ["203.0.113.7/32"].
+alb_ingress_cidrs = ["0.0.0.0/0"]
+
+# Week 2 toggles (each adds cost while running)
+enable_transit_gateway  = true
+enable_site_to_site_vpn = true
+enable_client_vpn       = true
+enable_privatelink      = true
+
+# Week 3
+waf_rate_limit        = 500
+waf_blocked_countries = []
+waf_blocked_ips       = []
+# enable_shield_advanced    = false  # needs an existing USD 3,000/month subscription
+# enable_global_accelerator = false
+
+# Week 4
+enable_traffic_mirroring = true
+mirror_source            = "a"
+alert_email              = ""
+enable_cloudtrail        = true
+
+# Incident response: list "a" and/or "b" to isolate those app instances.
+quarantined_app_instances = []
+ir_case_id                = "IR-0001"
+
+# Keep evidence after destroy (enables S3 Object Lock on the evidence bucket).
+force_destroy_buckets = true
