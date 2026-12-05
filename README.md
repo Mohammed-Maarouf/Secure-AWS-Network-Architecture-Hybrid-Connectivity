@@ -13,57 +13,9 @@ This Terraform project builds the whole four-week lab with one `terraform apply`
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  user((Internet user))
-  cf[CloudFront + WAF]
-  s3[(S3 site bucket<br/>private, OAC)]
-  user --> cf --> s3
-  user -->|HTTP| alb
+![Secure AWS Network Architecture & Hybrid Connectivity](secure-aws-network-architecture-v2.png)
 
-  subgraph APP["App VPC 10.0.0.0/16"]
-    direction TB
-    subgraph PUB["Public 10.0.0-1.0/24"]
-      alb[ALB + WAF]
-      nat[NAT gateway]
-    end
-    subgraph APPT["App 10.0.10-11.0/24"]
-      ec2a[EC2 app-a]
-      ec2b[EC2 app-b]
-      sensor[Mirror sensor]
-      cvpn[Client VPN ENI]
-      ssmep[SSM endpoints]
-    end
-    subgraph DBT["DB 10.0.20-21.0/24"]
-      rds[(RDS MySQL)]
-    end
-    alb --> ec2a & ec2b
-    ec2a & ec2b --> rds
-    ec2a -. VXLAN mirror .-> sensor
-  end
-
-  tgw{{Transit Gateway}}
-  subgraph SHARED["Shared VPC 10.1.0.0/16"]
-    svc[Service instance]
-    nlb[Internal NLB<br/>endpoint service]
-    nlb --> svc
-  end
-  subgraph PARTNER["Partner VPC 10.2.0.0/16"]
-    pinst[Partner instance]
-    plep[PrivateLink endpoint]
-  end
-  subgraph ONPREM["Simulated on-prem 192.168.0.0/16"]
-    sswan[strongSwan CGW]
-  end
-  laptop((Remote user))
-
-  APP <--> tgw
-  SHARED <--> tgw
-  sswan <== IPsec VPN ==> tgw
-  APP <-. VPC peering .-> PARTNER
-  plep -. PrivateLink .-> nlb
-  laptop == Client VPN mTLS ==> cvpn
-```
+*(Vector version: [secure-aws-network-architecture-v2.svg](secure-aws-network-architecture-v2.svg))*
 
 ## CIDR plan
 
@@ -221,7 +173,7 @@ terraform destroy
 | VPC design, subnet/CIDR plan | this README, `locals.tf`, `terraform output subnet_plan` |
 | EC2/ALB/RDS deployment | `week1-workloads.tf` |
 | SG/NACL rules | `week1-security.tf`, tables above |
-| Architecture and hub-and-spoke diagrams | Mermaid diagram above, TGW table |
+| Architecture and hub-and-spoke diagrams | [Architecture diagram](secure-aws-network-architecture-v2.png), TGW table |
 | Peering, endpoint and PrivateLink setup | `week2-spokes.tf`, `modules/spoke-vpc` |
 | VPN configuration | `week2-vpn.tf`, `templates/strongswan-userdata.sh.tftpl` |
 | Route table documentation | `week1-network.tf`, `week2-transit-gateway.tf`, tables above |

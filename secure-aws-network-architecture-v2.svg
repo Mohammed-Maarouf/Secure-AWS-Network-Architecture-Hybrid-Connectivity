@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2480 1400" width="2480" height="1400" font-family="Inter, 'Segoe UI', Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<filter id="shadow" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#1F2937" flood-opacity="0.12"/></filter>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#232F3E"/></marker>
+<marker id="as" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#232F3E"/></marker>
+<marker id="p" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7C4DFF"/></marker>
+<marker id="ps" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7C4DFF"/></marker>
+<marker id="t" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0F766E"/></marker>
+<marker id="ts" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0F766E"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E8710A"/></marker>
+<marker id="os" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#E8710A"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6B7280"/></marker>
+<marker id="gs" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6B7280"/></marker>
+</defs>
+<rect width="2480" height="1400" fill="#F6F8FB"/>
+<text x="40" y="52" font-size="30" font-weight="800" fill="#14213D" text-anchor="start">Secure AWS Network Architecture &amp; Hybrid Connectivity</text>
+<text x="40" y="80" font-size="15" font-weight="400" fill="#5B6778" text-anchor="start">Layered VPC design with Transit Gateway segmentation, edge protection and hybrid connectivity  ·  us-east-1</text>
+<g transform="translate(0,95)">
+<rect x="270" y="30" width="2190" height="1160" rx="16" fill="#FFFFFF" stroke="#232F3E" stroke-width="2" />
+<rect x="290" y="14" width="190" height="32" rx="8" fill="#232F3E" stroke="none" stroke-width="0" />
+<text x="385" y="36" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle">AWS Cloud · us-east-1</text>
+<rect x="20" y="95" width="160" height="90" rx="12" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<circle cx="100" cy="125" r="11" fill="#3B82F6"/>
+<path d="M80 153 Q80 137 100 137 Q120 137 120 153 Z" fill="#3B82F6"/>
+<text x="100" y="175" font-size="14.5" font-weight="700" fill="#1F2937" text-anchor="middle">Internet user</text>
+<rect x="20" y="767" width="160" height="90" rx="12" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<circle cx="100" cy="797" r="11" fill="#0F766E"/>
+<path d="M80 825 Q80 809 100 809 Q120 809 120 825 Z" fill="#0F766E"/>
+<text x="100" y="847" font-size="14.5" font-weight="700" fill="#1F2937" text-anchor="middle">Remote user</text>
+<rect x="320" y="90" width="300" height="100" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="332" y="121.0" width="38" height="38" rx="8" fill="#7C4DFF" stroke="none" stroke-width="0" />
+<text x="351" y="145.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">CF</text>
+<text x="382" y="137.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">CloudFront</text>
+<text x="382" y="155.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">AWS WAF · Shield Standard</text>
+<rect x="760" y="90" width="310" height="100" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="772" y="121.0" width="38" height="38" rx="8" fill="#3F8624" stroke="none" stroke-width="0" />
+<text x="791" y="145.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">S3</text>
+<text x="822" y="137.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">S3 site bucket</text>
+<text x="822" y="155.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">private · Origin Access Control</text>
+<path d="M620 140 H758" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M180 140 H318" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="195.5" y="97.0" width="59.0" height="30" rx="15.0" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.6" />
+<text x="225" y="115.0" font-size="12" font-weight="700" fill="#232F3E" text-anchor="middle">HTTPS</text>
+<text x="1100" y="125" font-size="13" font-weight="600" fill="#5B6778" text-anchor="start" font-style="italic">Static content path</text>
+<text x="1100" y="145" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">bucket is never public; only CloudFront can read it</text>
+<rect x="300" y="300" width="840" height="790" rx="14" fill="#F5F2FF" stroke="#7C4DFF" stroke-width="2.2" />
+<text x="322" y="332" font-size="17" font-weight="700" fill="#7C4DFF" text-anchor="start">App VPC</text>
+<text x="399.8" y="332" font-size="13.5" font-weight="500" fill="#5B6778" text-anchor="start">10.0.0.0/16</text>
+<rect x="325" y="355" width="790" height="180" rx="10" fill="#F2F8E8" stroke="#5B8C1A" stroke-width="1.6" />
+<text x="341" y="381" font-size="13.5" font-weight="700" fill="#5B8C1A" text-anchor="start">Public tier</text>
+<text x="430" y="381" font-size="12" font-weight="500" fill="#5B6778" text-anchor="start">10.0.0.0/24 · 10.0.1.0/24</text>
+<rect x="355" y="405" width="255" height="90" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="367" y="431.0" width="38" height="38" rx="8" fill="#7C4DFF" stroke="none" stroke-width="0" />
+<text x="386" y="455.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">ALB</text>
+<text x="417" y="447.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">Application LB</text>
+<text x="417" y="465.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">AWS WAF · HTTP :80</text>
+<rect x="800" y="405" width="290" height="90" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="812" y="431.0" width="38" height="38" rx="8" fill="#7C4DFF" stroke="none" stroke-width="0" />
+<text x="831" y="455.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">NAT</text>
+<text x="862" y="447.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">NAT gateway</text>
+<text x="862" y="465.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">egress for private subnets</text>
+<rect x="325" y="565" width="790" height="335" rx="10" fill="#EDF4FC" stroke="#1D70B8" stroke-width="1.6" />
+<text x="341" y="591" font-size="13.5" font-weight="700" fill="#1D70B8" text-anchor="start">App tier</text>
+<text x="341" y="889" font-size="12" font-weight="500" fill="#5B6778" text-anchor="start">10.0.10.0/24 · 10.0.11.0/24</text>
+<rect x="355" y="625" width="185" height="85" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="367" y="648.5" width="38" height="38" rx="8" fill="#E8710A" stroke="none" stroke-width="0" />
+<text x="386" y="672.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">EC2</text>
+<text x="417" y="664.5" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">EC2 app-a</text>
+<text x="417" y="682.5" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">private · SSM only</text>
+<rect x="630" y="625" width="185" height="85" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="642" y="648.5" width="38" height="38" rx="8" fill="#6B7280" stroke="none" stroke-width="0" />
+<text x="661" y="672.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">SEN</text>
+<text x="692" y="664.5" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">Mirror sensor</text>
+<text x="692" y="682.5" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">captures VXLAN pcap</text>
+<rect x="905" y="625" width="185" height="85" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="917" y="648.5" width="38" height="38" rx="8" fill="#E8710A" stroke="none" stroke-width="0" />
+<text x="936" y="672.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">EC2</text>
+<text x="967" y="664.5" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">EC2 app-b</text>
+<text x="967" y="682.5" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">private · SSM only</text>
+<rect x="355" y="770" width="185" height="85" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="367" y="793.5" width="38" height="38" rx="8" fill="#7C4DFF" stroke="none" stroke-width="0" />
+<text x="386" y="817.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">VPN</text>
+<text x="417" y="809.5" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">Client VPN ENI</text>
+<text x="417" y="827.5" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">endpoint association</text>
+<rect x="630" y="770" width="185" height="85" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="642" y="793.5" width="38" height="38" rx="8" fill="#7C4DFF" stroke="none" stroke-width="0" />
+<text x="661" y="817.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">VPC</text>
+<text x="692" y="809.5" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">SSM endpoints</text>
+<text x="692" y="827.5" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">Session Manager</text>
+<rect x="325" y="930" width="790" height="130" rx="10" fill="#EEF0FB" stroke="#3B48CC" stroke-width="1.6" />
+<text x="341" y="956" font-size="13.5" font-weight="700" fill="#3B48CC" text-anchor="start">DB tier</text>
+<text x="392" y="956" font-size="12" font-weight="500" fill="#5B6778" text-anchor="start">10.0.20.0/24 · 10.0.21.0/24</text>
+<rect x="580" y="975" width="520" height="70" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="592" y="991.0" width="38" height="38" rx="8" fill="#3B48CC" stroke="none" stroke-width="0" />
+<text x="611" y="1015.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">RDS</text>
+<text x="642" y="1007.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">RDS MySQL</text>
+<text x="642" y="1025.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">encrypted · password in Secrets Manager · local route only</text>
+<path d="M447 495 V623" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M560 495 V600 H997 V623" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M540 667 H628" fill="none" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#g)"/>
+<text x="584" y="655" font-size="10.5" font-weight="700" fill="#6B7280" text-anchor="middle">VXLAN</text>
+<text x="584" y="686" font-size="10.5" font-weight="700" fill="#6B7280" text-anchor="middle">mirror</text>
+<path d="M447 710 V738 H600 V973" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M997 710 V973" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1290" y="395" width="300" height="120" rx="10" fill="#14213D" stroke="#14213D" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1302" y="436.0" width="38" height="38" rx="8" fill="#14213D" stroke="none" stroke-width="0" />
+<text x="1321" y="460.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">TGW</text>
+<text x="1352" y="447.0" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Transit Gateway</text>
+<text x="1352" y="464.0" font-size="12" font-weight="400" fill="#C7D2E4" text-anchor="start">3 route tables:</text>
+<text x="1352" y="479.0" font-size="12" font-weight="400" fill="#C7D2E4" text-anchor="start">app · shared · on-prem</text>
+<rect x="1302" y="436" width="38" height="38" rx="8" fill="#7C4DFF"/>
+<text x="1321" y="460" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">TGW</text>
+<path d="M1140 455 H1288" fill="none" stroke="#7C4DFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#p)" marker-start="url(#ps)"/>
+<rect x="1166.0" y="412.0" width="96.0" height="30" rx="15.0" fill="#FFFFFF" stroke="#7C4DFF" stroke-width="1.6" />
+<text x="1214" y="430.0" font-size="12" font-weight="700" fill="#7C4DFF" text-anchor="middle">attachment</text>
+<rect x="1760" y="370" width="460" height="165" rx="14" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.2" stroke-dasharray="8 6" />
+<text x="1782" y="402" font-size="17" font-weight="700" fill="#6B7280" text-anchor="start">Simulated on-prem</text>
+<text x="1953.8" y="402" font-size="13.5" font-weight="500" fill="#5B6778" text-anchor="start">192.168.0.0/16</text>
+<rect x="1790" y="420" width="400" height="80" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1802" y="441.0" width="38" height="38" rx="8" fill="#6B7280" stroke="none" stroke-width="0" />
+<text x="1821" y="465.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">CGW</text>
+<text x="1852" y="457.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">strongSwan CGW</text>
+<text x="1852" y="475.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">customer gateway (simulated)</text>
+<path d="M1590 455 H1788" fill="none" stroke="#0F766E" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#t)" marker-start="url(#ts)"/>
+<rect x="1630.7" y="412.0" width="88.60000000000001" height="30" rx="15.0" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6" />
+<text x="1675" y="430.0" font-size="12" font-weight="700" fill="#0F766E" text-anchor="middle">IPsec VPN</text>
+<rect x="1760" y="740" width="680" height="225" rx="14" fill="#F5F2FF" stroke="#7C4DFF" stroke-width="2.2" />
+<text x="1782" y="772" font-size="17" font-weight="700" fill="#7C4DFF" text-anchor="start">Shared VPC</text>
+<text x="1888.0" y="772" font-size="13.5" font-weight="500" fill="#5B6778" text-anchor="start">10.1.0.0/16</text>
+<rect x="1790" y="857" width="280" height="90" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1802" y="883.0" width="38" height="38" rx="8" fill="#7C4DFF" stroke="none" stroke-width="0" />
+<text x="1821" y="907.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">NLB</text>
+<text x="1852" y="899.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">Internal NLB</text>
+<text x="1852" y="917.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">endpoint service (PrivateLink)</text>
+<rect x="2115" y="857" width="300" height="90" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="2127" y="883.0" width="38" height="38" rx="8" fill="#E8710A" stroke="none" stroke-width="0" />
+<text x="2146" y="907.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">EC2</text>
+<text x="2177" y="899.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">Service instance</text>
+<text x="2177" y="917.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">shared internal service</text>
+<path d="M2070 902 H2113" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1520 515 V640 H1900 V738" fill="none" stroke="#7C4DFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#p)" marker-start="url(#ps)"/>
+<rect x="1662.0" y="625.0" width="96.0" height="30" rx="15.0" fill="#FFFFFF" stroke="#7C4DFF" stroke-width="1.6" />
+<text x="1710" y="643.0" font-size="12" font-weight="700" fill="#7C4DFF" text-anchor="middle">attachment</text>
+<rect x="1330" y="740" width="310" height="225" rx="14" fill="#FFF6EC" stroke="#E8710A" stroke-width="2.2" />
+<text x="1352" y="772" font-size="17" font-weight="700" fill="#E8710A" text-anchor="start">Partner VPC</text>
+<text x="1467.4" y="772" font-size="13.5" font-weight="500" fill="#5B6778" text-anchor="start">10.2.0.0/16</text>
+<rect x="1352" y="790" width="266" height="62" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1364" y="802.0" width="38" height="38" rx="8" fill="#E8710A" stroke="none" stroke-width="0" />
+<text x="1383" y="826.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">EC2</text>
+<text x="1414" y="818.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">Partner instance</text>
+<text x="1414" y="836.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">third-party workload</text>
+<rect x="1352" y="868" width="266" height="70" rx="10" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1364" y="884.0" width="38" height="38" rx="8" fill="#E8710A" stroke="none" stroke-width="0" />
+<text x="1383" y="908.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">VPCE</text>
+<text x="1414" y="900.0" font-size="15.5" font-weight="700" fill="#1F2937" text-anchor="start">PrivateLink endpoint</text>
+<text x="1414" y="918.0" font-size="12" font-weight="400" fill="#5B6778" text-anchor="start">interface endpoint</text>
+<path d="M1140 902 H1328" fill="none" stroke="#7C4DFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6" marker-end="url(#p)" marker-start="url(#ps)"/>
+<rect x="1195.0" y="851.0" width="78" height="46" rx="12" fill="#FFFFFF" stroke="#7C4DFF" stroke-width="1.6" />
+<text x="1234" y="869.0" font-size="12" font-weight="700" fill="#7C4DFF" text-anchor="middle">VPC</text>
+<text x="1234" y="885.0" font-size="12" font-weight="700" fill="#7C4DFF" text-anchor="middle">peering</text>
+<path d="M1618 902 H1788" fill="none" stroke="#E8710A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" marker-end="url(#o)"/>
+<rect x="1653.0" y="859.0" width="100" height="30" rx="15.0" fill="#FFFFFF" stroke="#E8710A" stroke-width="1.6" />
+<text x="1703" y="877.0" font-size="12" font-weight="700" fill="#E8710A" text-anchor="middle">PrivateLink</text>
+<path d="M100 185 V450 H353" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="67.0" y="297.0" width="66" height="46" rx="12" fill="#FFFFFF" stroke="#232F3E" stroke-width="1.6" />
+<text x="100" y="315.0" font-size="12" font-weight="700" fill="#232F3E" text-anchor="middle">HTTP</text>
+<text x="100" y="331.0" font-size="12" font-weight="700" fill="#232F3E" text-anchor="middle">:80</text>
+<path d="M180 812 H353" fill="none" stroke="#0F766E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#t)"/>
+<rect x="179.0" y="755.0" width="92" height="46" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.6" />
+<text x="225" y="773.0" font-size="12" font-weight="700" fill="#0F766E" text-anchor="middle">Client VPN</text>
+<text x="225" y="789.0" font-size="12" font-weight="700" fill="#0F766E" text-anchor="middle">mTLS</text>
+<rect x="300" y="1105" width="840" height="70" rx="12" fill="#F8FAFC" stroke="#C9D3E0" stroke-width="1.5" />
+<text x="322" y="1131" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">Controls on every tier</text>
+<text x="322" y="1155" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">SG chain ALB → app → DB  ·  NACL per tier  ·  IMDSv2  ·  encrypted EBS / RDS / S3  ·  no SSH/RDP</text>
+<text x="1330" y="1022" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">Segmentation guarantees (enforced by Transit Gateway route tables)</text>
+<rect x="1330" y="1038" width="350" height="120" rx="12" fill="#FFF5F6" stroke="#F0B7BF" stroke-width="1.5" />
+<rect x="1344" y="1056" width="30" height="30" rx="8" fill="#D13A4F" stroke="none" stroke-width="0" />
+<text x="1359" y="1077" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">✕</text>
+<text x="1386" y="1077" font-size="15" font-weight="700" fill="#8A1C2B" text-anchor="start">Shared  ✕  On-prem</text>
+<text x="1348" y="1108" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">Separate TGW route tables: both</text>
+<text x="1348" y="1127" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">reach App, never each other</text>
+<rect x="1710" y="1038" width="350" height="120" rx="12" fill="#FFF5F6" stroke="#F0B7BF" stroke-width="1.5" />
+<rect x="1724" y="1056" width="30" height="30" rx="8" fill="#D13A4F" stroke="none" stroke-width="0" />
+<text x="1739" y="1077" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">✕</text>
+<text x="1766" y="1077" font-size="15" font-weight="700" fill="#8A1C2B" text-anchor="start">On-prem  ✕  RDS</text>
+<text x="1728" y="1108" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">DB subnets have no TGW route,</text>
+<text x="1728" y="1127" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">so the database is unreachable</text>
+<rect x="2090" y="1038" width="350" height="120" rx="12" fill="#FFF5F6" stroke="#F0B7BF" stroke-width="1.5" />
+<rect x="2104" y="1056" width="30" height="30" rx="8" fill="#D13A4F" stroke="none" stroke-width="0" />
+<text x="2119" y="1077" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">✕</text>
+<text x="2146" y="1077" font-size="15" font-weight="700" fill="#8A1C2B" text-anchor="start">Partner  ✕  Shared</text>
+<text x="2108" y="1108" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">Peering is not transitive; the partner</text>
+<text x="2108" y="1127" font-size="12.5" font-weight="400" fill="#5B6778" text-anchor="start">reaches the service via PrivateLink only</text>
+</g>
+<rect x="300" y="1275" width="1900" height="52" rx="12" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
+<text x="322" y="1308" font-size="13.5" font-weight="700" fill="#1F2937" text-anchor="start">Legend</text>
+<line x1="410" y1="1305" x2="454" y2="1305" stroke="#232F3E" stroke-width="2.5" stroke-linecap="round"/>
+<text x="466" y="1310" font-size="13" font-weight="500" fill="#1F2937" text-anchor="start">Request traffic</text>
+<line x1="610" y1="1305" x2="654" y2="1305" stroke="#7C4DFF" stroke-width="3.2" stroke-linecap="round"/>
+<text x="666" y="1310" font-size="13" font-weight="500" fill="#1F2937" text-anchor="start">Transit Gateway attachment</text>
+<line x1="890" y1="1305" x2="934" y2="1305" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+<text x="946" y="1310" font-size="13" font-weight="500" fill="#1F2937" text-anchor="start">Encrypted VPN (IPsec / Client VPN mTLS)</text>
+<line x1="1280" y1="1305" x2="1324" y2="1305" stroke="#7C4DFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 6"/>
+<text x="1336" y="1310" font-size="13" font-weight="500" fill="#1F2937" text-anchor="start">VPC peering</text>
+<line x1="1470" y1="1305" x2="1514" y2="1305" stroke="#E8710A" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 6"/>
+<text x="1526" y="1310" font-size="13" font-weight="500" fill="#1F2937" text-anchor="start">PrivateLink</text>
+<line x1="1640" y1="1305" x2="1684" y2="1305" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="1696" y="1310" font-size="13" font-weight="500" fill="#1F2937" text-anchor="start">Traffic mirror</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4ZmYwYWY4Yi0yNWMyLTQyOWYtODE5MC0wZjZiZTZkZGI4YjMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEuuu4WCpx4gHp/h8Uwn49sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozNmRjZmIxMi1kYmI0LTRlN2YtOTRiZC04ZjNkYTYzYzlkOGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoVQGbc7+Oom65kkvrsAUv8wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggNLIG6haBHu5xrPpZ5WkN3aZDtGA+RxwrJzMCWZBd6n6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPp03Y2fzuGfM9mhqdlYrNIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPLEMKfoFtcgFlsZIZNG4ETH/youeYS2L8Le5b2xo4+BZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWCcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhmZjBhZjhiLTI1YzItNDI5Zi04MTkwLTBmNmJlNmRkYjhiMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBkZTE3YTM3LTFjYTYtNDE1MC1iMjg5LTkzYTNlZjQ0N2NkYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA0sgbqFoEe7nGs+lnlaQ3dpkO0YD5HHCsnMwJZkF3qfqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEcLW8mwI3p3xRe8BKUhNFoY2LcBAb7s2xfxgOm3tzAqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggdtK2/eGjKui5/tpGdo/TSGp7TNFopibtloEorSboZgd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKntJ+clm980VNacDcpsF3lGgplRUjeaaLGI/W2apOeK9xSmMydm4lwoOwu1RIhY/DDFYWxAY3ZxImSQoGQldb0=</c2pa:manifest></metadata></svg>
